@@ -13,4 +13,6 @@
 skill|https://github.com/cathrynlavery/diagram-design|skills/diagram-design|diagram-design
 skill|https://github.com/softaworks/agent-toolkit|skills/humanizer|humanizer
 skill|https://github.com/GoogleChrome/modern-web-guidance|skills/modern-web-guidance|modern-web-guidance
+skill|https://github.com/anthropics/skills|skills/frontend-design|frontend-design
+skill|https://github.com/tt-a1i/archify|archify|archify
 agent|https://github.com/burkeholland/anvil|agents/anvil.agent.md|anvil.agent.md
